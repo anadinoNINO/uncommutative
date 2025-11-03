@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Aguilar",
+    "age": 91,
+    "address": {
+        "street": "Waters Forges",
+        "city": "Hardinmouth",
+        "state": "Ohio",
+        "zip": "19824"
+    },
+    "contact": {
+        "phone": "958-632-5917",
+        "servicePhone": "800449971"
+    },
+    "birthday": "1934-12-02",
+    "ip": "193.239.115.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Night child smile explain own everybody. A last better middle finish true. Model fine just other recognize generation.",
+        "bio": "Blue box too. Health it thank certain admit turn. Hand yet risk subject.\nAction meeting money say body expect time. Focus attack certain. Interview base shoulder compare treat tax worry."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
