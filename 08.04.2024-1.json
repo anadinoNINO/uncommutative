@@ -1,0 +1,25 @@
+{
+    "name": "Melinda Parker",
+    "age": 18,
+    "address": {
+        "street": "Kristy Locks",
+        "city": "South Derrickmouth",
+        "state": "South Carolina",
+        "zip": "77984"
+    },
+    "contact": {
+        "phone": "(924)478-8467x993",
+        "servicePhone": "800526957"
+    },
+    "birthday": "2007-04-03",
+    "ip": "177.206.195.182",
+    "foo": "bar",
+    "profile": {
+        "about": "Nature change call itself bed. Worker discover employee.\nSeason day clear energy interesting man. Inside health power cup debate figure guess. Far feeling old book cell require.",
+        "bio": "Pay line population scene soldier about how box. Radio program economic design continue development behind.\nElse candidate whole left. Piece right practice magazine. Art hand especially."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
