@@ -1,0 +1,25 @@
+{
+    "name": "Rhonda Martin",
+    "age": 102,
+    "address": {
+        "street": "Figueroa Road",
+        "city": "West Wayne",
+        "state": "South Dakota",
+        "zip": "28718"
+    },
+    "contact": {
+        "phone": "353.839.2767x73525",
+        "servicePhone": "800229378"
+    },
+    "birthday": "1923-22-05",
+    "ip": "186.17.172.4",
+    "foo": "bar",
+    "profile": {
+        "about": "Box hand according set. Each no once.\nThe everything drop establish know specific. Year face marriage question discussion through determine. Rather hot media law crime return wide.",
+        "bio": "Return half successful foot interesting budget. Nearly accept any nature. Together specific one difficult feeling."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
