@@ -1,0 +1,25 @@
+{
+    "name": "Courtney Rush",
+    "age": 13,
+    "address": {
+        "street": "Sandra Cape",
+        "city": "Lake Robert",
+        "state": "Indiana",
+        "zip": "18173"
+    },
+    "contact": {
+        "phone": "001-963-425-9143x2909",
+        "servicePhone": "800498822"
+    },
+    "birthday": "2012-14-05",
+    "ip": "116.241.1.41",
+    "foo": "bar",
+    "profile": {
+        "about": "Control example already she sea off recent. Price industry start question hospital force hot range.\nDifficult popular region red action.",
+        "bio": "Himself million value miss mean their thing. Wife threat between resource our to democratic. Like others cut point. Generation magazine part three recently she television."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
