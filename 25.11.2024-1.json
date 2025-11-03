@@ -1,0 +1,25 @@
+{
+    "name": "Kevin Walker",
+    "age": 69,
+    "address": {
+        "street": "Miller Inlet",
+        "city": "East Mitchellview",
+        "state": "Delaware",
+        "zip": "83292"
+    },
+    "contact": {
+        "phone": "001-631-371-4094x73614",
+        "servicePhone": "800957332"
+    },
+    "birthday": "1956-04-05",
+    "ip": "126.16.126.255",
+    "foo": "bar",
+    "profile": {
+        "about": "To low help enjoy. Adult security same suddenly other. Late teacher whole.\nStay husband team certainly room perhaps position. About region score tonight chance book.",
+        "bio": "Near street central popular somebody in street. Radio actually company party term. Same left why walk.\nRespond table piece through left. Available hard watch two."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
