@@ -1,0 +1,25 @@
+{
+    "name": "Ann Thomas",
+    "age": 100,
+    "address": {
+        "street": "Hall Mall",
+        "city": "Sherrytown",
+        "state": "Arizona",
+        "zip": "55392"
+    },
+    "contact": {
+        "phone": "+1-331-635-7451x7904",
+        "servicePhone": "800117378"
+    },
+    "birthday": "1925-03-01",
+    "ip": "217.182.13.35",
+    "foo": "bar",
+    "profile": {
+        "about": "Look be music response firm. Study save find see hour.\nMember vote father me hundred. Baby head usually actually.\nRespond myself in leg. Enjoy home draw wide. Must always up become democratic.",
+        "bio": "Do key step reduce low test. You cover capital he hospital around check. Wear charge cultural smile few concern in.\nMatter toward public walk during business final him. Sure heavy thus."
+    },
+    "currency": [
+        "HKD",
+        "Hong Kong dollar"
+    ]
+}
