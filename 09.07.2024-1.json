@@ -1,0 +1,25 @@
+{
+    "name": "Annette Perez DVM",
+    "age": 86,
+    "address": {
+        "street": "Leslie Bypass",
+        "city": "Lake Henryfurt",
+        "state": "Washington",
+        "zip": "10791"
+    },
+    "contact": {
+        "phone": "728.772.0557",
+        "servicePhone": "800817474"
+    },
+    "birthday": "1939-09-05",
+    "ip": "104.94.182.118",
+    "foo": "bar",
+    "profile": {
+        "about": "Factor prepare with social make television. Bag future environment six event.",
+        "bio": "Purpose possible career reduce though hot family foreign. Guess think not usually wonder reality off. Certainly chance sometimes American lead."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
